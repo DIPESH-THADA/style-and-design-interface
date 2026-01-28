@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- =============== Font Awesome Icons ================ -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+    <!-- =============== bootstrap cdn ================ -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="shortcut icon" type="image/png" href="./image/favicon.png" />
+    <link rel="stylesheet" href="style.css">
+    <title>Checkout Form</title>
+</head>
+
+<body>
+    <!-- ===== RESPONSIVE NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="./image/logo2.JPG" alt="D FASHION HUB LOGO" height="50px">
+            </a>
+
+            <!-- Search Bar (Visible on Desktop) -->
+            <form class="form-inline d-none d-lg-flex mx-auto search-form" style="width: 300px;">
+                <div class="input-group w-100">
+                    <input class="form-control" type="search" placeholder="Search products...">
+                    <div class="input-group-append">
+                        <button class="btn btn-outline-light" type="submit">
+                            <i class="fa-solid fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Icons (Desktop) -->
+            <ul class="navbar-nav ml-auto d-none d-lg-flex">
+                <li class="nav-item">
+                    <a class="nav-link position-relative" href="./checkout-folder/index.html">
+                        <i class="fa-solid fa-cart-arrow-down" style="font-size: 1.3rem;"></i>
+                        <span class="badge badge-danger position-absolute" style="top: -5px; right: -10px;">4</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./login-folder/index.html">
+                        <i class="fa-regular fa-circle-user" style="font-size: 1.3rem;"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="fa-solid fa-heart" style="font-size: 1.3rem;"></i>
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Toggle Button for Mobile -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Collapse Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Search Bar (Mobile) -->
+                <form class="form-inline w-100 d-lg-none mt-3 mb-3">
+                    <div class="input-group w-100">
+                        <input class="form-control" type="search" placeholder="Search products...">
+                        <div class="input-group-append">
+                            <button class="btn btn-outline-light" type="submit">
+                                <i class="fa-solid fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Main Navigation Menu -->
+                <ul class="navbar-nav ml-auto w-100 d-lg-none">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="#"><strong>Sale!</strong></a>
+                    </li>
+                    <hr class="d-lg-none">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./checkout-folder/index.html">
+                            <i class="fa-solid fa-cart-arrow-down"></i> Cart (4)
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./login-folder/index.html">
+                            <i class="fa-regular fa-circle-user"></i> Account
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fa-solid fa-heart"></i> Favorites
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Desktop Navigation (Visible on Desktop) -->
+                <ul class="navbar-nav ml-auto d-none d-lg-flex">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="#"><strong>Sale!</strong></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <h1 class="page-title">Checkout Form</h1>
+    <!-- =========== whole body section ============ -->
+    <main class="main-content">
+        <div class="container-fluid mt-5 mb-5">
+            <div class="row">
+                <!-- Checkout Form Section (50% on desktop, 100% on mobile) -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="checkout-container">
+                        <h1 class="mb-4 text-center">Checkout</h1>
+
+                        <!-- ============= CHECKOUT FORM ============= -->
+                        <form action="URL__for__checkout" class="checkout-form" method="POST">
+                            <fieldset class="checkout-box">
+                                <legend class="w-100">Shipping Address</legend>
+
+                                <!-- Shipping Information -->
+                                <div class="form-group">
+                                    <label><b>Shipping Information</b></label>
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <input type="text" class="form-control" name="firstname" required
+                                                placeholder="Enter First Name">
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <input type="text" class="form-control" name="lastname" required
+                                                placeholder="Enter Last Name">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Address -->
+                                <div class="form-group">
+                                    <input type="text" class="form-control mb-3" name="address" required
+                                        placeholder="Enter Address">
+                                    <input type="text" class="form-control" name="apartment"
+                                        placeholder="Enter Apartment, suite, etc. (optional)">
+                                </div>
+
+                                <!-- Country, City, Zip -->
+                                <div class="row form-group">
+                                    <div class="col-md-4 mb-3">
+                                        <label for="country">Country</label>
+                                        <select class="form-control" name="country" id="country" required>
+                                            <option value="">Select Country</option>
+                                            <option value="Germany">Germany</option>
+                                            <option value="Romania" selected>Romania</option>
+                                            <option value="Austria">Austria</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label for="city">City</label>
+                                        <select class="form-control" name="city" id="city" required>
+                                            <option value="">Select City</option>
+                                            <option value="Timisoara">Timisoara</option>
+                                            <option value="Arad" selected>Arad</option>
+                                            <option value="Bucharest">Bucharest</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label for="zip">Zip Code</label>
+                                        <input type="text" class="form-control" name="zip" id="zip" required
+                                            placeholder="Enter Zip Code">
+                                    </div>
+                                </div>
+
+                                <!-- Optional Field & Checkbox -->
+                                <div class="form-group">
+                                    <input type="text" class="form-control mb-3" name="optional"
+                                        placeholder="Additional Information (optional)">
+                                    <div class="custom-control custom-checkbox">
+                                        <input type="checkbox" class="custom-control-input" id="save-information"
+                                            name="save-information">
+                                        <label class="custom-control-label" for="save-information">
+                                            Save Contact Information for future purchases
+                                        </label>
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </form>
+                        <!-- ============= END OF CHECKOUT FORM ============= -->
+
+                        <!-- ============= PAYMENT FORM ============= -->
+                        <form action="URL__for__payment" class="payment-form mt-4" method="POST">
+                            <fieldset class="payment-box">
+                                <legend class="w-100">Payment Method</legend>
+
+                                <!-- Payment Options -->
+                                <div class="form-group">
+                                    <label class="mb-3">Select Payment Method</label>
+                                    <div class="row">
+                                        <div class="col-sm-6 mb-3">
+                                            <button type="button"
+                                                class="btn btn-outline-primary btn-block payment-option" id="paypal-btn"
+                                                data-method="paypal">
+                                                <img src="./image/logo.png" alt="Paypal Logo"
+                                                    style="max-width: 80px; height: auto;">
+                                            </button>
+                                        </div>
+                                        <div class="col-sm-6 mb-3">
+                                            <button type="button" class="btn btn-info btn-block payment-option"
+                                                id="card-btn" data-method="card">
+                                                Credit/Debit Card
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card Details (Hidden by default) -->
+                                <div id="card-details" style="display: none;">
+                                    <div class="row form-group">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="cardholder-name">Cardholder Name</label>
+                                            <input type="text" class="form-control" id="cardholder-name"
+                                                name="cardholder-name" placeholder="Cardholder Name">
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="card-number">Card Number</label>
+                                            <input type="text" class="form-control" id="card-number" name="card-number"
+                                                placeholder="Card Number">
+                                        </div>
+                                    </div>
+
+                                    <div class="row form-group">
+                                        <div class="col-md-4 mb-3">
+                                            <label for="month">Expiry Month</label>
+                                            <select class="form-control" name="month" id="month">
+                                                <option value="">Month</option>
+                                                <option value="01">01</option>
+                                                <option value="02">02</option>
+                                                <option value="03">03</option>
+                                                <option value="04">04</option>
+                                                <option value="05">05</option>
+                                                <option value="06">06</option>
+                                                <option value="07">07</option>
+                                                <option value="08">08</option>
+                                                <option value="09">09</option>
+                                                <option value="10">10</option>
+                                                <option value="11">11</option>
+                                                <option value="12">12</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-4 mb-3">
+                                            <label for="year">Expiry Year</label>
+                                            <select class="form-control" name="year" id="year">
+                                                <option value="">Year</option>
+                                                <option value="2025">2025</option>
+                                                <option value="2026">2026</option>
+                                                <option value="2027">2027</option>
+                                                <option value="2028">2028</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-4 mb-3">
+                                            <label for="cvv">CVV</label>
+                                            <input type="text" class="form-control" id="cvv" name="cvv"
+                                                placeholder="CVV" maxlength="4">
+                                        </div>
+                                    </div>
+
+                                    <div class="custom-control custom-checkbox">
+                                        <input type="checkbox" class="custom-control-input" id="save-card"
+                                            name="save-card">
+                                        <label class="custom-control-label" for="save-card">
+                                            Save card data for future payments
+                                        </label>
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </form>
+                        <!-- ============= END OF PAYMENT FORM ============= -->
+
+                        <!-- Checkout Button -->
+                        <button type="submit" class="btn btn-primary btn-lg btn-block mt-4" id="pay">
+                            Complete Purchase
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Review Cart Section (50% on desktop, 100% on mobile) -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <section class="review-cart">
+                        <h4 class="mb-4">Review Order</h4>
+
+                        <!-- Item 1 -->
+                        <div class="items-one">
+                            <img src="./image/jens decathlons jacket.avif" alt="jens decathlons jacket" width="100"
+                                height="auto">
+                            <div class="item-details">
+                                <table>
+                                    <tr>
+                                        <td class="product-name">jens decathlons jacket</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Quantity: 1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Size: M</td>
+                                    </tr>
+                                </table>
+                                <div class="qty-control" role="group" aria-label="Quantity">
+                                    <button class="qty-btn" data-action="decrease"
+                                        aria-label="Decrease quantity">−</button>
+                                    <input class="qty-input" type="number" min="1" value="1" aria-live="polite" />
+                                    <button class="qty-btn" data-action="increase"
+                                        aria-label="Increase quantity">+</button>
+                                </div>
+                            </div>
+                            <div class="item-price">
+                                <span>$149.99</span>
+                            </div>
+                        </div>
+                        <hr>
+
+                        <!-- Item 2 -->
+                        <div class="items-one">
+                            <img src="./image/ladies casual coat.webp" alt="ladies casual coat" width="100"
+                                height="auto">
+                            <div class="item-details">
+                                <table>
+                                    <tr>
+                                        <td class="product-name">ladies casual coat</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Quantity: 1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Size: M</td>
+                                    </tr>
+                                </table>
+                                <div class="qty-control" role="group" aria-label="Quantity">
+                                    <button class="qty-btn" data-action="decrease"
+                                        aria-label="Decrease quantity">−</button>
+                                    <input class="qty-input" type="number" min="1" value="1" aria-live="polite" />
+                                    <button class="qty-btn" data-action="increase"
+                                        aria-label="Increase quantity">+</button>
+                                </div>
+                            </div>
+                            <div class="item-price">
+                                <span>$129.99</span>
+                            </div>
+                        </div>
+                        <hr>
+
+                        <!-- Item 3 -->
+                        <div class="items-one">
+                            <img src="./image/t-shirt.webp" alt="t-shirt" width="100" height="auto">
+                            <div class="item-details">
+                                <table>
+                                    <tr>
+                                        <td class="product-name">Ladies T-Shirt</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Quantity: 1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Size: M</td>
+                                    </tr>
+                                </table>
+                                <div class="qty-control" role="group" aria-label="Quantity">
+                                    <button class="qty-btn" data-action="decrease"
+                                        aria-label="Decrease quantity">−</button>
+                                    <input class="qty-input" type="number" min="1" value="1" aria-live="polite" />
+                                    <button class="qty-btn" data-action="increase"
+                                        aria-label="Increase quantity">+</button>
+                                </div>
+                            </div>
+                            <div class="item-price">
+                                <span>$29.99</span>
+                            </div>
+                        </div>
+                        <hr>
+
+                        <!-- Item 4 -->
+                        <div class="items-one">
+                            <img src="./image/ladies-skirts.webp" alt="ladies-skirts" width="100" height="auto">
+                            <div class="item-details">
+                                <table>
+                                    <tr>
+                                        <td class="product-name">Ladies Skirts</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Quantity: 1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Size: M</td>
+                                    </tr>
+                                </table>
+                                <div class="qty-control" role="group" aria-label="Quantity">
+                                    <button class="qty-btn" data-action="decrease"
+                                        aria-label="Decrease quantity">−</button>
+                                    <input class="qty-input" type="number" min="1" value="1" aria-live="polite" />
+                                    <button class="qty-btn" data-action="increase"
+                                        aria-label="Increase quantity">+</button>
+                                </div>
+                            </div>
+                            <div class="item-price">
+                                <span>$79.99</span>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+    </main>
+
+    <!-- ===== RESPONSIVE FOOTER ===== -->
+    <footer class="bg-light py-5 mt-5">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Shop Section -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="footer-section">
+                        <button class="btn btn-link d-md-none w-100 text-left p-0 mb-3" type="button"
+                            data-toggle="collapse" data-target="#shopMenu" aria-expanded="false">
+                            <h5 class="mb-0">Shop <i class="fa-solid fa-chevron-down float-right"></i></h5>
+                        </button>
+                        <h5 class="d-none d-md-block mb-3">Shop</h5>
+                        <div id="shopMenu" class="collapse d-md-block">
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-dark text-decoration-none">Dresses</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Jackets</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Skirts</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Shoes & Bags</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Gift Cards</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Sales & Offers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Information Section -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="footer-section">
+                        <button class="btn btn-link d-md-none w-100 text-left p-0 mb-3" type="button"
+                            data-toggle="collapse" data-target="#infoMenu" aria-expanded="false">
+                            <h5 class="mb-0">Information <i class="fa-solid fa-chevron-down float-right"></i></h5>
+                        </button>
+                        <h5 class="d-none d-md-block mb-3">Information</h5>
+                        <div id="infoMenu" class="collapse d-md-block">
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-dark text-decoration-none">About Us</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Privacy Policy</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Terms & Conditions</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Delivery & Returns</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer Service Section -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="footer-section">
+                        <button class="btn btn-link d-md-none w-100 text-left p-0 mb-3" type="button"
+                            data-toggle="collapse" data-target="#serviceMenu" aria-expanded="false">
+                            <h5 class="mb-0">Customer Service <i class="fa-solid fa-chevron-down float-right"></i></h5>
+                        </button>
+                        <h5 class="d-none d-md-block mb-3">Customer Service</h5>
+                        <div id="serviceMenu" class="collapse d-md-block">
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-dark text-decoration-none">Contact Us</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">FAQs</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Order Tracking</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Payment Methods</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter Section -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="footer-section">
+                        <h5 class="mb-3">Subscribe</h5>
+                        <p class="text-muted small">Get updates on latest offers and new arrivals.</p>
+                        <form class="form-inline">
+                            <div class="input-group w-100">
+                                <input type="email" class="form-control" placeholder="Your email" required>
+                                <div class="input-group-append">
+                                    <button class="btn btn-primary" type="submit">
+                                        <i class="fa-solid fa-envelope"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <!-- Footer Bottom: Social Icons & Copyright -->
+            <section class="footer-bottom bg-dark text-white py-4">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 text-center text-md-left mb-3 mb-md-0">
+                            <span class="copyright">Copyright © <span class="year">2025</span> D Fashion Hub</span>
+                        </div>
+                        <div class="col-md-6 text-center text-md-right">
+                            <span class="follow-us-text mr-3">Follow Us:</span>
+                            <div class="social-icons d-inline-block">
+                                <a href="https://facebook.com" class="mr-3" title="Facebook">
+                                    <i class="fab fa-facebook-f" style="font-size: 1.2rem;"></i>
+                                </a>
+                                <a href="https://twitter.com" class="mr-3" title="Twitter">
+                                    <i class="fab fa-twitter" style="font-size: 1.2rem;"></i>
+                                </a>
+                                <a href="https://instagram.com" class="mr-3" title="Instagram">
+                                    <i class="fab fa-instagram" style="font-size: 1.2rem;"></i>
+                                </a>
+                                <a href="https://tiktok.com" title="TikTok">
+                                    <i class="fab fa-tiktok" style="font-size: 1.2rem;"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+        integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-6khuMg9gaYr5oBb7deVo2YUftH+cwAqee5x8SeJQjeuLUtLucAsfk2Roa8Gl/gIF"
+        crossorigin="anonymous"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
